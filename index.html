@@ -4,105 +4,94 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <meta name="description" content="Zhenchang Min is an undergraduate student in Software Engineering at Nanjing University. Research interests, projects, and contact.">
-  <title>Zhenchang Min · Home</title>
-  <link rel="stylesheet" href="css/style.css?v=20261010-portrait-4">
+  <meta name="description" content="Zhenchang Min — undergraduate student at Nanjing University. Research interests in computer vision, diffusion models, and generative modeling.">
+  <title>Zhenchang Min | Academic Homepage</title>
+  <link rel="stylesheet" href="css/style.css?v=20261203">
+  <script src="js/main.js?v=20261203" defer></script>
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="page-width header-inner">
       <a class="wordmark" href="#top">Zhenchang Min</a>
       <nav aria-label="Main navigation">
-        <a href="#about" data-en="About" data-zh="关于">About</a>
+        <a href="#about" data-en="About" data-zh="简介">About</a>
         <a href="#research" data-en="Research" data-zh="研究">Research</a>
+        <a href="#education" data-en="Education" data-zh="教育经历">Education</a>
+        <a href="#honors" data-en="Honors" data-zh="荣誉">Honors</a>
         <a href="#projects" data-en="Projects" data-zh="项目">Projects</a>
-        <a href="https://zhenchangmin.github.io/personal-blog/" target="_blank" rel="noopener noreferrer" data-en="Blog" data-zh="博客">Blog</a>
-        <a href="#personal" data-en="Personal" data-zh="生活">Personal</a>
       </nav>
-      <button class="language-switch" id="lang-toggle" type="button" aria-label="Switch language">中文</button>
+      <button class="language-switch" id="lang-toggle" type="button" aria-label="Switch to Chinese" hidden>中文</button>
     </div>
   </header>
-
   <main id="main" class="page-width">
-    <section class="introduction" id="about" aria-labelledby="intro-heading">
+    <section id="about" class="introduction" aria-labelledby="name">
+      <figure class="portrait">
+        <img src="assets/profile.jpg" width="520" height="650" alt="Portrait of Zhenchang Min" fetchpriority="high">
+      </figure>
       <div class="intro-copy">
-        <h1 id="intro-heading">Zhenchang Min <span class="chinese-name">闵振昌</span></h1>
-        <p class="affiliation" data-en="Undergraduate student · Software Engineering · Nanjing University"
-           data-zh="南京大学 · 软件工程专业本科生">Undergraduate student · Software Engineering · Nanjing University</p>
-        <p data-en="I am an undergraduate student at Nanjing University, interested in generative models and efficient inference."
-           data-zh="我目前就读于南京大学软件工程专业，对生成式模型和高效推理感兴趣。">I am an undergraduate student at Nanjing University, interested in generative models and efficient inference.</p>
-        <p data-en="Recently, I have been working on medical image synthesis and cross-cultural poetry rewriting. I also enjoy building small, useful pieces of software."
-           data-zh="最近在做医学影像合成和跨文化诗歌重写相关的研究，也喜欢动手开发一些实用的软件。">Recently, I have been working on medical image synthesis and cross-cultural poetry rewriting. I also enjoy building small, useful pieces of software.</p>
+        <h1 id="name">Zhenchang Min <span class="chinese-name" lang="zh-CN">闵振昌</span></h1>
+        <p class="affiliation" data-en="Undergraduate Student in Software Engineering" data-zh="软件工程专业本科生">Undergraduate Student in Software Engineering</p>
+        <p class="institution" data-en="Nanjing University" data-zh="南京大学">Nanjing University</p>
+        <p class="bio" data-en="I am an undergraduate student at Nanjing University. My research interests lie in computer vision and generative modeling, particularly diffusion models and flow matching. I am interested in understanding and improving generative models for visual tasks, with an emphasis on generation quality and computational efficiency." data-zh="我目前就读于南京大学软件工程专业，研究兴趣集中在计算机视觉与生成式建模，尤其是扩散模型和流匹配。我关注生成模型在视觉任务中的机制与改进方法，特别是生成质量与计算效率。">I am an undergraduate student at Nanjing University. My research interests lie in computer vision and generative modeling, particularly diffusion models and flow matching. I am interested in understanding and improving generative models for visual tasks, with an emphasis on generation quality and computational efficiency.</p>
         <p class="quick-links">
           <a href="mailto:mmm493027@gmail.com" data-en="Email" data-zh="邮箱">Email</a>
           <span aria-hidden="true">/</span>
-          <a href="https://github.com/ZhenchangMin" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://github.com/ZhenchangMin">GitHub</a>
           <span aria-hidden="true">/</span>
-          <a href="https://zhenchangmin.github.io/personal-blog/" target="_blank" rel="noopener noreferrer" data-en="Blog" data-zh="博客">Blog</a>
+          <a href="https://zhenchangmin.github.io/personal-blog/" data-en="Personal Blog" data-zh="个人博客">Personal Blog</a>
         </p>
       </div>
-      <figure class="portrait">
-        <img src="assets/profile.jpg" width="520" height="650" alt="Zhenchang Min standing on a traditional Chinese street" loading="eager">
-      </figure>
     </section>
-
     <section id="research" class="content-section" aria-labelledby="research-heading">
-      <h2 id="research-heading" data-en="Research" data-zh="研究">Research</h2>
-      <p class="section-intro"
-         data-en="I'm exploring how generative models work, how to evaluate them, and how to make their inference more efficient."
-         data-zh="我关注生成式模型的工作方式、质量评估，以及如何提高推理效率。">I'm exploring how generative models work, how to evaluate them, and how to make their inference more efficient.</p>
+      <h2 id="research-heading" data-en="Research Interests" data-zh="研究兴趣">Research Interests</h2>
+      <ul class="interests">
+        <li data-en="Computer Vision" data-zh="计算机视觉">Computer Vision</li>
+        <li data-en="Diffusion Models &amp; Flow Matching" data-zh="扩散模型与流匹配">Diffusion Models &amp; Flow Matching</li>
+        <li data-en="Conditional Image Generation" data-zh="条件图像生成">Conditional Image Generation</li>
+        <li data-en="Efficient Generative Model Inference" data-zh="生成模型高效推理">Efficient Generative Model Inference</li>
+      </ul>
+    </section>
+    <section id="education" class="content-section" aria-labelledby="education-heading">
+      <h2 id="education-heading" data-en="Education" data-zh="教育经历">Education</h2>
       <div class="entry">
         <div class="entry-heading">
-          <h3 data-en="MRI-to-FDG-PET Synthesis" data-zh="MRI 到 FDG-PET 影像合成">MRI-to-FDG-PET Synthesis</h3>
-          <span class="entry-status" data-en="Ongoing" data-zh="进行中">Ongoing</span>
+          <h3 data-en="Nanjing University" data-zh="南京大学">Nanjing University</h3>
+          <span class="entry-status" data-en="Present" data-zh="在读">Present</span>
         </div>
-        <p data-en="Studying MRI-conditioned PET generation and the trade-off between reconstruction quality and inference cost."
-           data-zh="研究以 MRI 为条件的 PET 影像生成，以及重建质量与推理成本之间的权衡。">Studying MRI-conditioned PET generation and the trade-off between reconstruction quality and inference cost.</p>
-      </div>
-      <div class="entry">
-        <div class="entry-heading">
-          <h3 data-en="Cross-Cultural Poetry Rewriting" data-zh="跨文化诗歌重写">Cross-Cultural Poetry Rewriting</h3>
-          <span class="entry-status" data-en="Ongoing" data-zh="进行中">Ongoing</span>
-        </div>
-        <p data-en="Exploring the rewriting of English poems into classical Chinese verse, with attention to poetic form, imagery, style control, and evaluation."
-           data-zh="探索将英语诗歌重写为中文古典诗体，关注诗体约束、意象保留、风格控制及其评价方法。">Exploring the rewriting of English poems into classical Chinese verse, with attention to poetic form, imagery, style control, and evaluation.</p>
-        <p class="entry-links"><a href="https://github.com/ZhenchangMin/Cross-Cultural-Poetry-Rewriting-Model" target="_blank" rel="noopener noreferrer">Code ↗</a></p>
+        <p data-en="Undergraduate studies in Software Engineering" data-zh="软件工程专业，本科">Undergraduate studies in Software Engineering</p>
       </div>
     </section>
-
+    <section id="honors" class="content-section" aria-labelledby="honors-heading">
+      <h2 id="honors-heading" data-en="Honors &amp; Awards" data-zh="荣誉与奖励">Honors &amp; Awards</h2>
+      <!-- Replace this generic entry with the verified official scholarship name and award year. -->
+      <ul class="honors-list">
+        <li data-en="Scholarship recipient" data-zh="奖学金获得者">Scholarship recipient</li>
+      </ul>
+    </section>
+    <!-- Add a Publications section only once there are publicly shareable papers. -->
     <section id="projects" class="content-section" aria-labelledby="projects-heading">
-      <h2 id="projects-heading" data-en="Selected Projects" data-zh="一些项目">Selected Projects</h2>
+      <h2 id="projects-heading" data-en="Selected Projects" data-zh="精选项目">Selected Projects</h2>
       <div class="entry">
-        <div class="entry-heading"><h3>AI Translator</h3></div>
-        <p data-en="A Windows desktop tool for selecting and translating text, with an optional customizable desktop companion. Built with C# and WPF."
-           data-zh="Windows 桌面划词翻译工具，提供可选的自定义桌宠。主要使用 C# 和 WPF 开发。">A Windows desktop tool for selecting and translating text, with an optional customizable desktop companion. Built with C# and WPF.</p>
-        <p class="entry-links"><a href="https://github.com/ZhenchangMin/ai-translator" target="_blank" rel="noopener noreferrer">GitHub ↗</a> <span class="link-separator">·</span> <a href="https://github.com/ZhenchangMin/ai-translator/releases" target="_blank" rel="noopener noreferrer">Releases ↗</a></p>
+        <div class="entry-heading">
+          <h3><a href="https://github.com/ZhenchangMin/Cross-Cultural-Poetry-Rewriting-Model" data-en="Cross-Cultural Poetry Rewriting" data-zh="跨文化诗歌重写">Cross-Cultural Poetry Rewriting</a></h3>
+          <span class="entry-status" data-en="Research project" data-zh="科研项目">Research project</span>
+        </div>
+        <p data-en="Exploring the generation of classical Chinese verse from English poetry, with attention to poetic form, imagery, and evaluation." data-zh="探索从英语诗歌生成中文古典诗体，关注诗体约束、意象保留与评价方法。">Exploring the generation of classical Chinese verse from English poetry, with attention to poetic form, imagery, and evaluation.</p>
       </div>
       <div class="entry">
-        <div class="entry-heading"><h3>Git-Guild</h3></div>
-        <p data-en="A project exploring gamified open-source collaboration, with bounty tasks, contributor matching, and RPG-inspired progression."
-           data-zh="一个探索开源协作游戏化的平台，围绕悬赏任务、贡献者匹配和 RPG 式成长机制展开。">A project exploring gamified open-source collaboration, with bounty tasks, contributor matching, and RPG-inspired progression.</p>
-        <p class="entry-links"><a href="https://github.com/ZhenchangMin/Git-Guild" target="_blank" rel="noopener noreferrer">GitHub ↗</a></p>
+        <div class="entry-heading">
+          <h3><a href="https://github.com/ZhenchangMin/ai-translator">AI Translator</a></h3>
+          <span class="entry-status" data-en="Software project" data-zh="软件项目">Software project</span>
+        </div>
+        <p data-en="A Windows desktop tool for text selection and translation, built with C# and WPF." data-zh="基于 C# 和 WPF 开发的 Windows 桌面划词翻译工具。">A Windows desktop tool for text selection and translation, built with C# and WPF.</p>
+        <p class="entry-links"><a href="https://github.com/ZhenchangMin/ai-translator/releases" data-en="Releases" data-zh="发行版本">Releases</a></p>
       </div>
-    </section>
-
-    <section id="personal" class="content-section" aria-labelledby="personal-heading">
-      <h2 id="personal-heading" data-en="Outside of Work" data-zh="研究之外">Outside of Work</h2>
-      <p data-en="I follow football (especially Tottenham Hotspur), listen to TWICE, and enjoy anime. I also like traveling, reading, and keeping notes about things I discover."
-         data-zh="我喜欢足球（尤其是托特纳姆热刺）、TWICE 和动漫，也喜欢旅行、阅读，以及记录生活中遇见的新鲜事物。">I follow football (especially Tottenham Hotspur), listen to TWICE, and enjoy anime. I also like traveling, reading, and keeping notes about things I discover.</p>
-    </section>
-
-    <section id="contact" class="content-section contact-section" aria-labelledby="contact-heading">
-      <h2 id="contact-heading" data-en="Contact" data-zh="联系">Contact</h2>
-      <p><a href="mailto:mmm493027@gmail.com">mmm493027@gmail.com</a> <span class="link-separator">·</span> <a href="https://github.com/ZhenchangMin" target="_blank" rel="noopener noreferrer">GitHub ↗</a></p>
     </section>
   </main>
-
   <footer class="site-footer page-width">
     <span>© <span id="year">2026</span> Zhenchang Min</span>
-    <span data-en="Built with HTML and CSS." data-zh="使用 HTML 和 CSS 构建。">Built with HTML and CSS.</span>
+    <a href="mailto:mmm493027@gmail.com">mmm493027@gmail.com</a>
   </footer>
-  <script src="js/main.js?v=20261010-academic-2" defer></script>
 </body>
 </html>
