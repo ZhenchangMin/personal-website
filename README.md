@@ -1,6 +1,6 @@
 # Academic Homepage
 
-Zhenchang Min 的个人学术主页。纯静态 HTML、CSS、JavaScript，无框架、无构建步骤，可部署到 GitHub Pages。
+Zhenchang Min 的个人学术主页，采用 [Minimal Light](https://github.com/yaoyao-liu/minimal-light) 官方静态 HTML/CSS 版本的布局与样式（CC0 1.0），无需 Jekyll、框架或构建流程。
 
 ## 本地预览
 
@@ -8,11 +8,10 @@ Zhenchang Min 的个人学术主页。纯静态 HTML、CSS、JavaScript，无框
 
 ## 内容维护
 
-- `index.html`：个人简介、研究兴趣、教育经历、荣誉及精选项目。
-- `css/style.css`：字体、配色、布局及移动端样式。
-- `js/main.js`：中英文切换、语言偏好、页面标题及描述。
+- `index.html`：双语个人介绍、研究兴趣、教育经历、奖学金和 Git-Guild 项目。
+- `css/minimal-light.css`：官方模板 CSS，来源提交 `3786d5d480d2cfb1e384ae83bf43752998d78f80`。
+- `css/style.css`：个人定制（响应式布局、字体、头像、语言切换）。
+- `js/main.js`：中英文切换、语言偏好和页面元数据。
 - `assets/profile.jpg`：个人照片。
 
-双语内容同时更新默认英文文本、`data-en` 和 `data-zh`。
-奖学金条目待补充正式名称和获奖年份；不要虚构奖项等级或金额。
-有可公开的论文成果后，在 HTML 中标记的位置新增 Publications 栏目。
+奖学金年份与正式中文名称待补充。未来有可公开论文时，在 HTML 标记处添加 Publications。
