@@ -4,8 +4,8 @@
   const toggle = document.getElementById("lang-toggle");
   const year = document.getElementById("year");
   const descriptions = {
-    en: "Zhenchang Min — undergraduate student at Nanjing University. Research interests in computer vision, diffusion models, and generative modeling.",
-    zh: "闵振昌的个人学术主页。南京大学软件工程专业本科生，研究兴趣为计算机视觉、扩散模型与生成式建模。"
+    en: "Zhenchang Min — undergraduate student at Nanjing University. Research interests in computer vision, diffusion models, and LLM serving.",
+    zh: "闵振昌的个人学术主页。南京大学软件工程专业本科生，研究兴趣为计算机视觉、扩散模型与大语言模型推理服务。"
   };
   function applyLanguage(language) {
     const zh = language === "zh";
